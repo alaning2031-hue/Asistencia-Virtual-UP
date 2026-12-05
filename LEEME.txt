@@ -1,0 +1,18 @@
+ASISTENCIA VIRTUAL - Universidad de Pamplona
+
+EJECUTAR EN EL COMPUTADOR (terminal de VS Code, dentro de esta carpeta)
+  1) py -m pip install -r requirements.txt     (solo la primera vez)
+  2) py importar.py datos_simulados.xlsx       (solo la primera vez)
+  3) py app.py                                 y abrir http://127.0.0.1:8000
+  Para apagar: Ctrl+C. Al importar, las claves generadas quedan en credenciales_generadas.csv (no publicarlo).
+
+DEJAR LA ASISTENCIA EN CERO
+  py reiniciar_asistencia.py
+
+PRUEBAS
+  py -m pip install pytest
+  py -m pytest -q
+
+CONTRASEÑAS TEMPORALES
+  El sistema las muestra en pantalla al crear o reiniciar un usuario.
+  El administrador se las envía a la persona desde su propio correo.

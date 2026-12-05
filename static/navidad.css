@@ -1,0 +1,20 @@
+/* Detalles navideños. Para quitarlos, borrar en base.html la línea de navidad.css y el bloque "navidad" */
+.luces { position: fixed; top: 0; left: 0; right: 0; height: 34px; z-index: 20; pointer-events: none;
+         background: url("luces.svg") repeat-x; animation: titilar 1.6s ease-in-out infinite alternate; will-change: opacity; }
+@keyframes titilar { from { opacity: .65; } to { opacity: 1; } }
+/* La nieve se mueve con "transform": lo hace la tarjeta gráfica y no produce tirones */
+.nieve { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.nieve::before { content: ""; position: absolute; left: 0; right: 0; top: -260px; bottom: 0; opacity: .6;
+  background-image: radial-gradient(circle at 20px 30px, #fff 2.5px, transparent 3.5px),
+                    radial-gradient(circle at 140px 110px, #fff 1.5px, transparent 2.5px),
+                    radial-gradient(circle at 90px 210px, #fff 2px, transparent 3px);
+  background-size: 260px 260px; animation: nevar 14s linear infinite; will-change: transform; }
+@keyframes nevar { to { transform: translateY(260px); } }
+.arboles { position: fixed; right: 8px; bottom: 0; width: 190px; height: 130px; z-index: -1; pointer-events: none;
+           background: url("arboles.svg") right bottom / contain no-repeat; }
+header { top: 36px; margin-top: 36px; }
+.fondo-login main { padding-top: 40px; }
+.modo-proyeccion .nieve, .modo-proyeccion .arboles { display: none; }
+.modo-proyeccion main { padding-top: 40px; }
+@media (max-width: 600px) { .arboles { width: 100px; height: 70px; } footer { padding-bottom: 80px; } }
+@media (prefers-reduced-motion: reduce) { .luces, .nieve::before { animation: none; } }

@@ -13,7 +13,6 @@ RESPONSABLES POR MÓDULO (según el cronograma del proyecto, EDT 1.3):
   1.2.1 Arquitectura ............... Marialis Savet Morante Villamizar
   1.2.2 UI Mobile-First / 1.2.3 Vistas del docente ... Alan Yesid Beltrán
   1.4 Pruebas: 1.4.1 y 1.4.2 Marialis Savet Morante Villamizar; 1.4.3 Donny Javier López
-Los responsables revisan, prueban y sustentan su módulo. Declaración de uso de IA: ver LEEME.txt.
 """
 import csv
 import io
